@@ -68,7 +68,6 @@ README.md                          — этот файл
 retail_analysis.pdf                — презентация (13 слайдов)
 speaker_notes.md                   — заметки к слайдам
 dashboard_snapshot.xlsx            — статичный снимок дашборда с диаграммами
-dashboard_snapshot.pdf             — снимок дашборда
 analysis_tz1_trading_points.xlsx   — расчёты по торговым точкам
 analysis_tz2_incidents_promo.xlsx  — расчёты по сбоям и акциям
 ```
