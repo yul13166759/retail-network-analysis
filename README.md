@@ -9,7 +9,6 @@
 ## Ссылки
 - 📑 [Презентация (PDF)](retail_analysis.pdf) — 13 слайдов с выводами
 - 📝 [Заметки к слайдам](speaker_notes.md) — рассуждения и проверки по каждому слайду
-- 📊 [Снимок дашборда (PDF)](dashboard_snapshot.pdf)
 - 📈 [Excel-снимок дашборда](dashboard_snapshot.xlsx) — статичная копия с диаграммами
 - 🔗 [Интерактивный дашборд (Google Sheets)](https://docs.google.com/spreadsheets/d/1Qc2gncLre0pqEjA_e2PpXGNb7oAyWVeUHAJzuLugg9k/edit?usp=sharing) — фильтры адрес / валюта / сумма работают через QUERY
 - 🧮 [Рабочая книга 1: торговые точки](analysis_tz1_trading_points.xlsx)
